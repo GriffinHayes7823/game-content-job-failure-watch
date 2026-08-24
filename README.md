@@ -15,7 +15,7 @@ curl --request POST http://127.0.0.1:8000/job-runs \
   }'
 ```
 
-This service gives scheduled game-content work a concrete finishing signal. A player asset pipeline, live event publisher, or moderation worker posts its batch result to `/job-runs`; the route returns `healthy` or `attention_required`. Failed work is captured through Infrai with a single INFRAI_API_KEY, using the same small REST interface available to the other modules.
+This service gives scheduled game-content work a concrete finishing signal. A player asset pipeline, live event publisher, or moderation worker posts its batch result to `/job-runs`; the route returns `healthy` or `attention_required`. Failed work is captured through Infrai with one key and one bill for every capability, using the same small REST interface available to the other modules.
 
 ## Follow one asset batch
 
